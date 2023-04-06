@@ -13,17 +13,10 @@
 | key | 설명 | 타입 | 비고 |
 |:--------|:--------:|--------:|--------:|
 | id| 아이디| String| |
-| id| 아이디| String| |
-| id| 아이디| String| |
-| id| 아이디| String| |
-
-{
-    "id": "testid2",
-    "pwd": "testpwd2",
-    "name": "testname2",
-    "role": "student",
-    "num":"19164342"
-}
+| pwd| 비밀번호| String| |
+| name| 이름| String| |
+| role| 역할| String| |
+| num| 학번| String| |
 
 ### 성공(예시)
 ```
