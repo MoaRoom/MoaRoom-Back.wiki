@@ -1,1 +1,1 @@
-![image](https://user-images.githubusercontent.com/80668325/229724516-22f1bf13-1f3c-4fca-9636-609d0fc5cbb1.png)
+![23-1  졸업프로젝트](https://user-images.githubusercontent.com/80668325/231754147-a527b952-82df-4302-87ff-9a2872a6d3a8.png)
